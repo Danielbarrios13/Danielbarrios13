@@ -33,7 +33,7 @@ Más de 2 años en entornos productivos construyendo **automatizaciones serverle
 ### 📌 Proyectos
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| [**TechStore**](https://github.com/Danielbarrios13/techstore) | Sistema de gestión comercial: tienda en línea con carrito, panel de inventario, roles y alertas de stock | Java 17 · Spring Boot · MySQL · Bootstrap |
+| [**TechStore**](https://github.com/Danielbarrios13/techstore) | Sistema de gestión comercial: tienda en línea, punto de venta con control de inventario e IVA, API REST documentada con Swagger y probada con Postman, roles y alertas de stock | Java 17 · Spring Boot · MySQL · Bootstrap |
 | [**Portafolio**](https://danielbarrios13.github.io) | Mi sitio personal con experiencia y proyectos | HTML · CSS · JavaScript |
 
 ### 🎓 Formación
